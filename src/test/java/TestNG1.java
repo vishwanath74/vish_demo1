@@ -16,6 +16,10 @@ public class TestNG1 {
     void TearDown(){
         System.out.println("After Method");
     }
+    @BeforeMethod
+    void for_Branch(){
+        System.out.println("to check for new branch creation");
+    }
 
 
 }
